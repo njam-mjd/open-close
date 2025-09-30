@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Daily NJ Openings/Closings Scan</title>
+    <link>https://example.com/feeds/nj-openings-closings.xml</link>
+    <description>Daily scan of news about business/restaurant/store openings and closings in New Jersey.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 30 Sep 2025 17:01:26 +0000</lastBuildDate>
+    <pubDate>Tue, 30 Sep 2025 17:01:26 +0000</pubDate>
+    <item>
+      <title>Starbucks to close 5 NJ stores</title>
+      <link>https://example.com/starbucks-nj-closures</link>
+      <guid isPermaLink="false">nj-openings-20250930170126-1</guid>
+      <pubDate>Tue, 30 Sep 2025 17:01:26 +0000</pubDate>
+      <category>Closings</category>
+      <description><![CDATA[Starbucks announced it will close five New Jersey locations as part of a North American restructuring plan.]]></description>
+    </item>
+    <item>
+      <title>Kitchen Step closes Jersey City location</title>
+      <link>https://example.com/kitchen-step-closing</link>
+      <guid isPermaLink="false">nj-openings-20250930170126-2</guid>
+      <pubDate>Tue, 30 Sep 2025 17:01:26 +0000</pubDate>
+      <category>Closings</category>
+      <description><![CDATA[The Kitchen Step in Jersey City’s Van Vorst Park has closed. Newark Airport branch remains open.]]></description>
+    </item>
+    <item>
+      <title>Iron Hill Brewery shutters NJ restaurants</title>
+      <link>https://example.com/iron-hill-nj-closures</link>
+      <guid isPermaLink="false">nj-openings-20250930170126-3</guid>
+      <pubDate>Tue, 30 Sep 2025 17:01:26 +0000</pubDate>
+      <category>Closings</category>
+      <description><![CDATA[Iron Hill Brewery has abruptly closed all of its New Jersey locations, including Voorhees and Maple Shade.]]></description>
+    </item>
+  </channel>
+</rss>
